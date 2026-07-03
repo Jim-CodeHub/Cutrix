@@ -26,6 +26,12 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
     qt_add_executable(Cutrix
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
+        canvas/cruler.h canvas/cruler.cpp
+        canvas/cview.cpp canvas/cview.h
+        canvas/canvas.h canvas/canvas.cpp
+        utils.h utils.cpp
+        canvas/paper.h canvas/paper.cpp
+        canvas/cards.h canvas/cards.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET Cutrix APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR
