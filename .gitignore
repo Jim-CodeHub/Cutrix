@@ -82,3 +82,10 @@ CMakeLists.txt.user*
 .uic/
 /build*/
 /.qtcreator/
+
+#Exclude
+!xLib/
+!xLib/**/*.dll
+!xLib/**/*.a
+!xLib/**/*.lib
+!xLib/**/*.pdb
